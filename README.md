@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Shailu</h1>
-<h3 align="center">Aspiring Data engineer 📊 | Excel • SQL • Tableau • Python • Databricks | Rajasthan, India</h3>
+<h3 align="center">Aspiring Data Engineer & Data Analyst 📊 | SQL • ETL • Data Warehousing • Tableau | Rajasthan, India</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Internships-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20to-Data%20Engineer%20%26%20Analyst%20Internships-brightgreen?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -18,13 +18,12 @@
 
 ## 💫 About Me
 
-- 📊 I'm a **Data Analyst in the making**, turning raw data into clear insights and dashboards
-- 🧮 I work with **Excel, SQL, Tableau, Python and Databricks**
-- 📈 My dashboards are published on **Tableau Public**
-- 🌐 I also build small web projects with HTML, CSS and JavaScript
-- 🌱 Learning and improving by building one project at a time
-- 🤝 Looking for **data analyst internships** and collaboration on data projects
-- 💬 Ask me about: Data Analysis, Excel, SQL, Dashboards
+- 🏗️ I build **data pipelines and data warehouses** in SQL using Medallion Architecture (Bronze, Silver, Gold)
+- 📊 I analyze data with **advanced SQL** and turn it into dashboards on **Tableau Public**
+- 🧮 My main tools are **SQL, MySQL, Tableau and Excel**, and I am learning **Python and Databricks**
+- 🌱 I learn by building one project at a time, from raw data to final insights
+- 🤝 I'm looking for **data engineer and data analyst internships**
+- 💬 Ask me about: SQL, ETL, Data Warehousing, Data Analysis, Dashboards
 
 ---
 
@@ -50,9 +49,9 @@
 
 ---
 
-## 📊 Data Analytics Projects
 
-## 📊 Data Analytics Projects
+
+## 📊 Data  Projects
 
 | Project | Focus | Description | Tools |
 |---|---|---|---|

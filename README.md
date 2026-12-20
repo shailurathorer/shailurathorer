@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shailu</h1>
-<h3 align="center">Aspiring Data Analyst 📊 | Excel • SQL • Tableau • Python • Databricks | Rajasthan, India</h3>
+<h3 align="center">Aspiring Data engineer 📊 | Excel • SQL • Tableau • Python • Databricks | Rajasthan, India</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Internships-brightgreen?style=for-the-badge" />
@@ -52,12 +52,13 @@
 
 ## 📊 Data Analytics Projects
 
-| Project | Description | Tools |
-|---|---|---|
-| [SQL Data Warehouse Project](https://github.com/shailurathorer/sql-data-warehouse-project) | End-to-end data warehouse using Medallion Architecture (Bronze, Silver, Gold): ETL pipelines, data cleaning, and a star schema for analytics | MySQL / SQL |
-| [Netflix Data Analysis](https://github.com/shailurathorer/Netflix-Data-Analysis) | Exploring Netflix content trends: genres, countries, release years | Python / Excel |
-| [EV Data Analysis](https://github.com/shailurathorer/evdata-analysis) | Analysing electric vehicle data to find patterns and insights | Python / Excel |
-| [Tableau Dashboards](https://public.tableau.com/app/profile/shailu.rathore/vizzes) | Interactive dashboards published on Tableau Public | Tableau |
+## 📊 Data Analytics Projects
+
+| Project | Focus | Description | Tools |
+|---|---|---|---|
+| [SQL Data Warehouse Project](https://github.com/shailurathorer/sql-data-warehouse-project) | Data Engineering | End-to-end data warehouse using Medallion Architecture (Bronze, Silver, Gold): ETL pipelines, data cleaning, and a star schema | MySQL / SQL |
+| [SQL Advanced Data Analytics Project](https://github.com/shailurathorer/sql-advanced-data-analytics-project) | Data Analytics | Trend, cumulative, year-over-year, part-to-whole, and segmentation analysis, plus customer and product KPI reports | MySQL / SQL |
+| [Tableau Dashboards](https://public.tableau.com/app/profile/shailu.rathore/vizzes) | Data Visualization | Three interactive dashboards: Customer Analysis, EV Market Analytics 2020-2026, and E-commerce Customer Spending | Tableau |
 
 ---
 
